@@ -1,0 +1,237 @@
+:root {
+    /* === Colors === */
+    --bg-color: #ebdfca;
+    --text-primary: #1a1a1a;
+    --text-secondary: #5a5a5a;
+    --text-muted: #8a8a8a;
+    --accent: #2c3e50;
+
+    /* === Surfaces === */
+    --surface-elevated: rgba(255, 255, 255, 0.55);
+    --surface-elevated-hover: rgba(255, 255, 255, 0.85);
+    --border-subtle: rgba(0, 0, 0, 0.06);
+    --border-default: rgba(0, 0, 0, 0.1);
+    --shadow-sm: 0 2px 20px rgba(0, 0, 0, 0.03);
+    --shadow-md: 0 8px 40px rgba(0, 0, 0, 0.06);
+
+    /* === Typography === */
+    --font-serif: 'IBM Plex Serif', Georgia, serif;
+    --font-sans: 'Inter', -apple-system, sans-serif;
+
+    /* === Spacing === */
+    --section-gap: 6rem;
+    --card-padding: 2rem;
+    --max-width: 1400px;
+
+    /* === Transitions === */
+    --transition-fast: 0.2s ease;
+    --transition-base: 0.4s ease;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+/* === Typography === */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* === Unified Card System === */
+.card {
+    background: var(--surface-elevated);
+    border: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-sm);
+    padding: var(--card-padding);
+    transition: all var(--transition-base);
+}
+
+.card:hover {
+    background: var(--surface-elevated-hover);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+}
+
+/* === Section Labels === */
+.section-label {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-family: var(--font-sans);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+}
+
+.section-label::before {
+    content: '';
+    width: 40px;
+    height: 1px;
+    background: var(--accent);
+}
+
+/* === Section Titles === */
+.section-title {
+    font-family: var(--font-sans);
+    font-size: 0.7rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--text-muted);
+    margin-bottom: 2.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-default);
+}
+
+/* === Tags === */
+.tag {
+    font-family: var(--font-sans);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--accent);
+}
+
+.tag--pill {
+    padding: 0.4rem 0.8rem;
+    background: rgba(44, 62, 80, 0.08);
+    border-radius: 2px;
+}
+
+/* === Links === */
+.link-arrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: gap var(--transition-fast);
+}
+
+.link-arrow:hover {
+    gap: 0.85rem;
+}
+
+/* === Buttons === */
+.btn {
+    display: inline-block;
+    padding: 1rem 2rem;
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all var(--transition-base);
+    text-align: center;
+}
+
+.btn--primary {
+    background: var(--text-primary);
+    color: var(--bg-color);
+}
+
+.btn--primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.btn--secondary {
+    background: transparent;
+    border: 1px solid var(--text-primary);
+    color: var(--text-primary);
+}
+
+.btn--secondary:hover {
+    background: var(--text-primary);
+    color: var(--bg-color);
+}
+
+/* === Selection === */
+::selection {
+    background: var(--accent);
+    color: var(--bg-color);
+}
+
+/* === Scrollbar === */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-color);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c4b8a5;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #b0a391;
+}
+
+/* === Focus States === */
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+    :root {
+        --section-gap: 4rem;
+        --card-padding: 1.5rem;
+    }
+}

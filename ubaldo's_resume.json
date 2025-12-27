@@ -1,0 +1,517 @@
+{
+  "basics": {
+    "name": "Ubaldo Senete",
+    "headline": "",
+    "email": "ubasenete7@gmail.com",
+    "phone": "+351929130286",
+    "location": "Porto, Portugal",
+    "url": {
+      "label": "",
+      "href": "https://ubaldosenete.vercel.app/"
+    },
+    "customFields": [],
+    "picture": {
+      "url": "https://storage.rxresu.me/cm7c4vr0u2biq1492xpo0nq5p/pictures/sccb2rxlrmxsx8h1l8iwthqk.jpg",
+      "size": 68,
+      "aspectRatio": 1,
+      "borderRadius": 0,
+      "effects": {
+        "hidden": true,
+        "border": false,
+        "grayscale": false
+      }
+    }
+  },
+  "sections": {
+    "summary": {
+      "name": "Summary",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "summary",
+      "content": "<p>Software engineering student driven and focused, with a strong passion for programming and problem-solving. With a background in Computer Science and Technology, I am eager to apply my skills in fast-paced development environments.</p>"
+    },
+    "awards": {
+      "name": "Awards",
+      "columns": 2,
+      "separateLinks": true,
+      "visible": true,
+      "id": "awards",
+      "items": [
+        {
+          "id": "u75e6lud93hk9fta893zb2me",
+          "visible": true,
+          "title": "7.1 Tech Hub - Hackaton",
+          "awarder": " ProSiebenSat.1 ",
+          "date": "April 2025",
+          "summary": "<p>Won a hackathon with a team project.</p>",
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "glcc7bnaunjqgds14n4un2yr",
+          "visible": true,
+          "title": "Golden ZJUter",
+          "awarder": "Zhejiang University of Technology",
+          "date": "June 2024",
+          "summary": "<p>Second in My Major, Top 3% in the school, recognized for academic excellence and active participation in school activities.</p>",
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        }
+      ]
+    },
+    "certifications": {
+      "name": "Certifications",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "certifications",
+      "items": []
+    },
+    "education": {
+      "name": "Education",
+      "columns": 2,
+      "separateLinks": true,
+      "visible": true,
+      "id": "education",
+      "items": [
+        {
+          "id": "fam407qvy8l6riixagqymk7p",
+          "visible": true,
+          "institution": "University of Porto",
+          "studyType": "Master's",
+          "area": "Software Engineering",
+          "score": "15 of 20",
+          "date": "September 2024 - Present",
+          "summary": "",
+          "url": {
+            "label": "",
+            "href": "https://www.up.pt/portal/pt/"
+          }
+        },
+        {
+          "id": "veg5ol4ggc9ulrk51x6dk38x",
+          "visible": true,
+          "institution": "Zhejiang University of Technology",
+          "studyType": "Bachelor",
+          "area": "Computer Science and Technology",
+          "score": "3.86 out of 5",
+          "date": "September 2020 - June 2024",
+          "summary": "",
+          "url": {
+            "label": "",
+            "href": "https://www.gjxy.zjut.edu.cn/index.php/en/home"
+          }
+        }
+      ]
+    },
+    "experience": {
+      "name": "Experience",
+      "columns": 3,
+      "separateLinks": true,
+      "visible": true,
+      "id": "experience",
+      "items": [
+        {
+          "id": "i7lz0qvgoo6ow8lw4pxs0leo",
+          "visible": true,
+          "company": "LeapChem",
+          "position": "Sales Manager",
+          "location": "Hangzhou, China",
+          "date": "November 2023 - April 2024",
+          "summary": "",
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "rh6yf6u8vj49ga9fnmrrvbld",
+          "visible": true,
+          "company": "Alibaba",
+          "position": "Promotions Assistant",
+          "location": "Hangzhou, China",
+          "date": "May 2021 - July 2023",
+          "summary": "",
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "bxsr2h5jnaknq0hk0y8krqij",
+          "visible": true,
+          "company": "Deloitte",
+          "position": "Tech Analyst",
+          "location": "Porto",
+          "date": "September 2025 - Present",
+          "summary": "<p></p>",
+          "url": {
+            "label": "",
+            "href": "https://www.deloitte.com/pt/pt.html"
+          }
+        }
+      ]
+    },
+    "volunteer": {
+      "name": "Volunteering",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "volunteer",
+      "items": []
+    },
+    "interests": {
+      "name": "Interests",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "interests",
+      "items": []
+    },
+    "languages": {
+      "name": "Languages",
+      "columns": 5,
+      "separateLinks": true,
+      "visible": true,
+      "id": "languages",
+      "items": [
+        {
+          "id": "ii1ah4etqxkh1ajrsjic40t3",
+          "visible": true,
+          "name": "English",
+          "description": "C2",
+          "level": 0
+        },
+        {
+          "id": "xlks8rsx1ch49ctk089oq2gt",
+          "visible": true,
+          "name": "Portuguese",
+          "description": "Native",
+          "level": 0
+        },
+        {
+          "id": "zajrzzfs9ufr4501bh3jszv3",
+          "visible": true,
+          "name": "Spanish",
+          "description": "A1",
+          "level": 0
+        },
+        {
+          "id": "yjcytjk252ws41mrdr4casw0",
+          "visible": true,
+          "name": "Chinese",
+          "description": "A1",
+          "level": 0
+        },
+        {
+          "id": "dbny6q6d5f5bajqsfmugegft",
+          "visible": true,
+          "name": "Changana",
+          "description": "Mother Tongue",
+          "level": 0
+        }
+      ]
+    },
+    "profiles": {
+      "name": "Profiles",
+      "columns": 2,
+      "separateLinks": true,
+      "visible": true,
+      "id": "profiles",
+      "items": [
+        {
+          "id": "lealoqfg1z5d28usbmpldtcj",
+          "visible": true,
+          "network": "Github",
+          "username": "TheOneCoderGod",
+          "icon": "github",
+          "url": {
+            "label": "",
+            "href": "https://github.com/TheOneCoderGod"
+          }
+        },
+        {
+          "id": "ryqakor01i2ittnyjrwa6bqm",
+          "visible": true,
+          "network": "Linkedin",
+          "username": "Ubaldo Senete",
+          "icon": "linkedin",
+          "url": {
+            "label": "",
+            "href": "https://www.linkedin.com/in/ubaldosenete/"
+          }
+        }
+      ]
+    },
+    "projects": {
+      "name": "Projects",
+      "columns": 3,
+      "separateLinks": true,
+      "visible": true,
+      "id": "projects",
+      "items": [
+        {
+          "id": "wem7u6oz0kzrl9g2bbgnurku",
+          "visible": true,
+          "name": "AutoGPT code writting tool",
+          "description": "Thesis",
+          "date": "",
+          "summary": "<ul><li><p>Created a Rust-based tool that utilizes the OpenAI API to automatically generate and refine backend server code.</p></li><li><p>Utilized Rust's safety features like ownership, borrowing, and concurrency to build a robust and efficient code generator</p></li><li><p>Incorporated error handling best practices in Rust to ensure stable, reliable server generation with comprehensive logging and diagnostics</p></li><li><p>Designed the tool to interact with the OpenAI API, producing backend code that adheres to best practices and customizable configurations</p></li></ul>",
+          "keywords": [],
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "i5prq1ugt6lbwnp9lp05bx7c",
+          "visible": true,
+          "name": "VerseForge",
+          "description": "",
+          "date": "",
+          "summary": "<ul><li><p>Writer’s Collaboration and Inspiration Platform Frontend Developer &amp; AI Integration</p></li><li><p>Developed the frontend of the app, focusing on user-friendly interfaces for writers to track their progress and collaborate chapter by chapter</p></li><li><p>Integrated AI features to help writers visualize their characters and storylines, using AI to generate character images and enhance creative processes</p></li><li><p>Enabled seamless collaboration and real-time updates, improving the writing experience for individual authors and teams</p></li></ul>",
+          "keywords": [],
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "lhlatryvkohk17gw22qfztw4",
+          "visible": true,
+          "name": "KurzVID",
+          "description": "",
+          "date": "",
+          "summary": "<ul><li><p>AI-Powered Movie Subtitle Analyzer for Engaging Reels<br><em>AI Integration &amp; Sentiment Analysis Developer</em></p></li><li><p>Developed an app that analyzes movie subtitles using sentiment analysis and large language models (LLMs) to identify key emotional moments</p></li><li><p>Utilized AI to extract engaging scenes and automatically convert them into short video reels aimed at increasing viewer retention and engagement</p></li><li><p>Implemented intelligent filtering algorithms to select high-impact moments, optimizing content for social media platforms</p></li></ul>",
+          "keywords": [],
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        }
+      ]
+    },
+    "publications": {
+      "name": "Publications",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "publications",
+      "items": []
+    },
+    "references": {
+      "name": "References",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "references",
+      "items": []
+    },
+    "skills": {
+      "name": "Technical Skills",
+      "columns": 4,
+      "separateLinks": true,
+      "visible": true,
+      "id": "skills",
+      "items": [
+        {
+          "id": "g3uipnmivwzhnui2a4v01gi9",
+          "visible": true,
+          "name": "Languages",
+          "description": "",
+          "level": 0,
+          "keywords": [
+            "C++",
+            "Java Script",
+            "Rust",
+            "Java",
+            "Phython"
+          ]
+        },
+        {
+          "id": "w19sj5667t1ibcog4bqe6l22",
+          "visible": true,
+          "name": "Framework",
+          "description": "",
+          "level": 0,
+          "keywords": [
+            "React"
+          ]
+        },
+        {
+          "id": "debdpbha804hr7ba7sfvcy1q",
+          "visible": true,
+          "name": "Tools",
+          "description": "",
+          "level": 0,
+          "keywords": [
+            "Git",
+            "Github",
+            "Docker",
+            "Postman",
+            "VsCode",
+            "Supabase"
+          ]
+        },
+        {
+          "id": "k4jsi3bwtgobf96clif45yvr",
+          "visible": true,
+          "name": "Desktop Apps",
+          "description": "",
+          "level": 0,
+          "keywords": [
+            "Ms word",
+            "Ms Excel",
+            "Ms PowerPoint",
+            "Canva",
+            "Adobe Lightroom"
+          ]
+        }
+      ]
+    },
+    "custom": {
+      "jdcc1sjtwep5emni34byaiz1": {
+        "name": "Soft Skills",
+        "columns": 5,
+        "separateLinks": true,
+        "visible": true,
+        "id": "jdcc1sjtwep5emni34byaiz1",
+        "items": [
+          {
+            "id": "f2g9rxdr4awnay6iz54svb1v",
+            "visible": true,
+            "name": "",
+            "description": "Public speaking and Active listening",
+            "date": "",
+            "location": "",
+            "summary": "",
+            "keywords": [],
+            "url": {
+              "label": "",
+              "href": ""
+            }
+          },
+          {
+            "id": "leknc5imo03l3sbgs91pzyi6",
+            "visible": true,
+            "name": "",
+            "description": "Persuasive communication and Interpersonal skills",
+            "date": "",
+            "location": "",
+            "summary": "",
+            "keywords": [],
+            "url": {
+              "label": "",
+              "href": ""
+            }
+          },
+          {
+            "id": "dsn0agl52lnh2mfxlhrkfcpc",
+            "visible": true,
+            "name": "",
+            "description": "Conflict resolution and Relationship building",
+            "date": "",
+            "location": "",
+            "summary": "",
+            "keywords": [],
+            "url": {
+              "label": "",
+              "href": ""
+            }
+          },
+          {
+            "id": "kayggcte7wzlzgk7ea8rz7n4",
+            "visible": true,
+            "name": "",
+            "description": "Strategic collaboration and Talent recognition and delegation",
+            "date": "",
+            "location": "",
+            "summary": "",
+            "keywords": [],
+            "url": {
+              "label": "",
+              "href": ""
+            }
+          },
+          {
+            "id": "vopxpwq0jpad516p3mh8ilzl",
+            "visible": true,
+            "name": "",
+            "description": "Team leadership and Negotiation",
+            "date": "",
+            "location": "",
+            "summary": "",
+            "keywords": [],
+            "url": {
+              "label": "",
+              "href": ""
+            }
+          }
+        ]
+      }
+    }
+  },
+  "metadata": {
+    "template": "rhyhorn",
+    "layout": [
+      [
+        [
+          "profiles",
+          "summary",
+          "experience",
+          "education",
+          "projects",
+          "skills",
+          "custom.jdcc1sjtwep5emni34byaiz1",
+          "languages",
+          "awards",
+          "volunteer",
+          "references"
+        ],
+        [
+          "interests",
+          "certifications",
+          "publications"
+        ]
+      ]
+    ],
+    "css": {
+      "value": "* {\n\toutline: 1px solid #000;\n\toutline-offset: 4px;\n}",
+      "visible": false
+    },
+    "page": {
+      "margin": 10,
+      "format": "a4",
+      "options": {
+        "breakLine": true,
+        "pageNumbers": true
+      }
+    },
+    "theme": {
+      "background": "#ffffff",
+      "text": "#000000",
+      "primary": "#475569"
+    },
+    "typography": {
+      "font": {
+        "family": "IBM Plex Serif",
+        "subset": "latin",
+        "variants": [
+          "regular",
+          "italic",
+          "600"
+        ],
+        "size": 12.15
+      },
+      "lineHeight": 1.4,
+      "hideIcons": false,
+      "underlineLinks": true
+    },
+    "notes": ""
+  }
+}
